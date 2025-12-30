@@ -3,3 +3,5 @@ frontend/node_modules/
 frontend/.next/
 *.log
 **/__pycache__/
+aspnet_core_shopping_portal/bin/
+aspnet_core_shopping_portal/obj/
